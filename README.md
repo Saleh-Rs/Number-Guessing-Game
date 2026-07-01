@@ -30,6 +30,12 @@ A simple and interactive number guessing game built with Python and Tkinter.
 python main.py
 ```
 
+# Preview 
+
+<p align="center">
+<img src="images/preview.png"width="600">
+</p>
+
 ## Author 
 Developed by Saleh Rs
 
